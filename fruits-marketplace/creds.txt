@@ -1,0 +1,21 @@
+Admin
+Admin@12345678
+$2y$10$HPNsfPi9ilGVxMPo4GBBbOIN7kgFm5wlIfixm00sFlQD2F2ZJy0w.
+
+buyer
+buyer@fruits.com
+Buyer@1234567890
+
+seller
+Seller@12345678
+
+UPDATE users
+SET password_hash = '$2y$10$HPNsfPi9ilGVxMPo4GBBbOIN7kgFm5wlIfixm00sFlQD2F2ZJy0w.'
+WHERE username = 'admin' OR role = 'admin';
+
+
+john@freshfruits.com
+John@12345678
+
+sara@freshfruits.com
+Sara@12345678
